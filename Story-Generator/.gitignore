@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# Model Files
+model/
+checkpoints/
+outputs/
+tokenized_dataset/
+logs/
+
+# Dataset
+dataset/stories.csv
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db

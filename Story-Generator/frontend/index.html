@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <title>AI Story Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📖 AI Story Generator</h1>
+
+    <textarea
+        id="prompt"
+        placeholder="Enter your story prompt..."
+    ></textarea>
+
+    <!-- Story Length -->
+
+    <label for="length"><b>Story Length</b></label>
+
+    <select id="length">
+
+        <option value="short">Short</option>
+
+        <option value="medium" selected>Medium</option>
+
+        <option value="long">Long</option>
+
+    </select>
+
+    <button onclick="generateStory()">
+        Generate Story
+    </button>
+
+    <div id="loading">
+        Generating Story...
+    </div>
+
+    <textarea
+        id="story"
+        readonly
+    ></textarea>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
